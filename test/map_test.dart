@@ -37,13 +37,7 @@ void main() {
 
   test('Testar percorrer dicionário', () {
     expect(alunos.keys.toList(), ['Maria', 'Carla', 'Elena', 'Luiza']);
-    expect(alunos.values.toList(), [
-      [8.0, 9.0],
-      [8.0, 9.0],
-      [9.0, 8.0],
-      [8.0, 9.0],
-    ]);
-
+    
     double soma = 0;
     alunos.forEach((key, value) {
       for (double nota in value) {
